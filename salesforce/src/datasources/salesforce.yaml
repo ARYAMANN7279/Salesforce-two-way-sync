@@ -3,6 +3,6 @@ loginUrl: https://login.salesforce.com
 instanceUrl: your_instance_url
 username: your_username
 password: your_password
-securityToken: yuour_token
-clientId: your_client_id
-clientSecret: your_client_secret
+securityToken: your_securityToken
+clientId: your_clientId
+clientSecret: your_clientSecret
